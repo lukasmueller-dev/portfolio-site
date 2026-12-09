@@ -59,11 +59,7 @@ section stays a pointer rather than a second copy that can drift from it.
   `bump-mini-vla.yml` and `nightly-e2e-full.yml`) — its 35-min timeout was
   only ever measured there; the other hero specs already cover
   mobile/webkit-mobile via `ci.yml`. See `docs/review-round-2-findings.md` #14.
-
-## Roadmap
-
-Planned work lives in `PROJECT_ROADMAP.md`, one designed item per task —
-this file keeps only the pointer.
+- 2026-12-09: no roadmap file; the vibe queue is the only backlog.
 
 ## Open questions
 
